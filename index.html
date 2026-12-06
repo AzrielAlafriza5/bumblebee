@@ -525,6 +525,9 @@
     const parallaxEls = [...document.querySelectorAll('[data-speed]')];
     const loaderEl = document.getElementById('loader');
     const canvas = document.getElementById('bee');
+    for (const a of document.querySelectorAll('a[href="#"]')) {
+      a.addEventListener('click', (e) => e.preventDefault());
+    }
 
     // 5a. DOM scroll effects
     const observer = new IntersectionObserver((entries) => {
